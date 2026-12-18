@@ -20,3 +20,4 @@
 .social-card>span:last-child{color:var(--pink);font-size:24px}
 @media(max-width:900px){.services article:nth-child(odd){border-left:0;padding-left:0}.services article:nth-child(even){border-left:1px solid var(--line);padding-left:24px}.social-section{gap:35px}}
 @media(max-width:600px){.social-section{grid-template-columns:1fr;gap:20px;padding-top:55px;padding-bottom:55px}.social-card{padding:20px}.services article:nth-child(even){padding-left:18px}.header nav{gap:12px;font-size:12px}}
+.map{grid-column:1/-1;border:1px solid var(--line);height:380px}.map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.8)}@media(max-width:600px){.map{height:300px}}

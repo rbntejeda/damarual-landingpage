@@ -19,7 +19,9 @@ Las URLs canónicas, Open Graph y sitemap ya apuntan a https://damarual.cl/. Si 
 
 - Contacto, dirección y servicios extraídos de las imágenes entregadas. Confirma que estén vigentes antes de publicar.
 - Hay dos usuarios de Instagram en los afiches: se usó `damarual.belleza`, el de la tarjeta con dirección de Damarual.
-- Los horarios de un afiche corresponden a otro usuario de Instagram; se invita a consultarlos para evitar publicar horarios incorrectos.
+- Horario confirmado por la clienta: lunes a viernes, 9:00 a 22:00. Medios de pago: efectivo, débito, crédito y transferencia.
+- El correo no se publica en la web, por decisión de la clienta. No se publican precios ni duraciones.
+- Ubicación y botón «Cómo llegar» enlazan a la ficha de Google Maps: https://maps.app.goo.gl/vkV98zUtWbfW8awj7
 - La imagen de cabello es un recorte del afiche entregado; no constituye una galería de resultados verificados. Agrega fotografías originales con autorización de publicación para crear un portafolio propio.
 - SEO inicial: descripción, título local, encabezados, canonical, Open Graph, sitemap y datos estructurados BeautySalon. No garantiza posiciones en Google.
 - Tras publicar: verificar Google Search Console, enviar sitemap y mantener actualizado el Perfil de Empresa de Google con dirección, teléfono, servicios y fotografías.
