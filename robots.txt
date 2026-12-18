@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://damarual.cl/sitemap.xml
